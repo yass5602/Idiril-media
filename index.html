@@ -8,6 +8,9 @@
 <meta name="description" content="Idiril Media, agence de montage vidéo spécialisée pour infopreneurs, créateurs de contenu et médias web. Reels viraux, sous-titres animés, stratégie éditoriale. +1,3M vues. Prenez rendez-vous.">
 
 <link rel="canonical" href="https://www.idiril-media.com/">
+<link rel="alternate" hreflang="fr" href="https://www.idiril-media.com/">
+<link rel="alternate" hreflang="en" href="https://www.idiril-media.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.idiril-media.com/">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Rilès Iddir — Idiril Media">
 <meta name="keywords" content="montage vidéo, monteur vidéo freelance, montage reels instagram, montage tiktok, montage youtube shorts, sous-titres animés, stratégie éditoriale vidéo, monteur vidéo créateur de contenu, agence vidéo média, infopreneur vidéo, vidéo virale réseaux sociaux, montage vidéo france">
@@ -193,6 +196,7 @@
   /* ── NAV ── */
   .nav-links { display: flex; align-items: center; gap: 36px; }
   .nav-cta { display: inline-flex; }
+  @media (min-width: 769px) and (max-width: 1000px) { .nav-links { gap: 18px; margin: 0 16px; } }
 
   /* ── CTA STICKY MOBILE ── */
   .sticky-cta-mobile {
@@ -359,6 +363,7 @@
         <a href="#offres" style="font:600 15px 'Public Sans',sans-serif;color:oklch(22% 0.03 285)">Offres</a>
         <a href="#faq" style="font:600 15px 'Public Sans',sans-serif;color:oklch(22% 0.03 285)">FAQ</a>
         <a href="#contact" style="font:600 15px 'Public Sans',sans-serif;color:oklch(22% 0.03 285)">Contact</a>
+        <a href="/en/" hreflang="en" lang="en" aria-label="English version" style="font:600 15px 'Public Sans',sans-serif;color:oklch(45% 0.13 300)">EN</a>
       </div>
       <a href="https://calendly.com/rilesiddir-pro" target="_blank" rel="noopener" class="nav-cta" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:linear-gradient(135deg, oklch(64% 0.16 300), oklch(30% 0.10 275));color:white;font:700 14px 'Sora',sans-serif">Réserver un appel gratuit</a>
       <button class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -372,6 +377,7 @@
       <a href="#offres" onclick="closeMenu()">Offres</a>
       <a href="#faq" onclick="closeMenu()">FAQ</a>
       <a href="#contact" onclick="closeMenu()">Contact</a>
+      <a href="/en/" hreflang="en" lang="en">English</a>
       <a href="https://calendly.com/rilesiddir-pro" target="_blank" rel="noopener" class="menu-cta">Réserver un appel gratuit</a>
     </div>
   </header>
